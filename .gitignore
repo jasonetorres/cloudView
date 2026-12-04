@@ -1,1 +1,15 @@
-node_modules
+/vendor
+/node_modules
+/cloudview.local.json
+.DS_Store
+**/.DS_Store
+.phpunit.result.cache
+.phpunit.cache
+.php-cs-fixer.cache
+.pest
+.idea
+.vscode
+.phpstorm.meta.php
+npm-debug.log
+yarn-error.log
+/public/hot
